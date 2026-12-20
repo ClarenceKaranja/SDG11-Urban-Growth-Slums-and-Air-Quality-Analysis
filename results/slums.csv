@@ -1,0 +1,182 @@
+code,country,share
+ABW,Aruba,0.0
+AFG,Afghanistan,71.6
+AGO,Angola,62.7
+ALB,Albania,2.7
+AND,Andorra,0.0
+ARE,United Arab Emirates,0.1
+ARG,Argentina,14.5
+ARM,Armenia,8.4
+ATG,Antigua and Barbuda,2.6
+AUS,Australia,0.0
+AUT,Austria,0.0
+BDI,Burundi,36.8
+BEL,Belgium,0.0
+BEN,Benin,64.0
+BFA,Burkina Faso,87.9
+BGD,Bangladesh,51.5
+BGR,Bulgaria,0.2
+BIH,Bosnia and Herzegovina,0.3
+BLZ,Belize,15.7
+BMU,Bermuda,0.1
+BOL,Bolivia,46.6
+BRA,Brazil,14.9
+BRN,Brunei Darussalam,21.6
+BTN,Bhutan,44.7
+BWA,Botswana,39.6
+CAF,Central African Republic,68.9
+CAN,Canada,1.1
+CHE,Switzerland,0.0
+CHL,Chile,7.3
+CHN,China,26.3
+CIV,Côte d'Ivoire,48.3
+CMR,Cameroon,32.7
+COD,"Congo, Dem. Rep.",78.4
+COG,"Congo, Rep.",75.3
+COL,Colombia,9.7
+COM,Comoros,48.5
+CPV,Cabo Verde,46.4
+CRI,Costa Rica,3.5
+CUB,Cuba,11.0
+CYM,Cayman Islands,5.5
+CYP,Cyprus,0.3
+CZE,Czechia,0.0
+DEU,Germany,0.0
+DJI,Djibouti,48.7
+DNK,Denmark,0.0
+DOM,Dominican Republic,11.2
+DZA,Algeria,13.2
+ECU,Ecuador,57.8
+EGY,"Egypt, Arab Rep.",3.8
+ERI,Eritrea,48.7
+ESP,Spain,0.0
+EST,Estonia,0.3
+ETH,Ethiopia,64.3
+FIN,Finland,0.0
+FJI,Fiji,9.4
+FRA,France,0.0
+GAB,Gabon,38.8
+GBR,United Kingdom,0.2
+GEO,Georgia,7.1
+GHA,Ghana,33.5
+GIN,Guinea,44.0
+GMB,"Gambia, The",37.1
+GNB,Guinea-Bissau,59.0
+GNQ,Equatorial Guinea,64.7
+GTM,Guatemala,37.6
+GUM,Guam,0.6
+GUY,Guyana,11.3
+HRV,Croatia,0.5
+HTI,Haiti,51.1
+IDN,Indonesia,19.4
+IRL,Ireland,8.5
+IRN,"Iran, Islamic Rep.",44.7
+IRQ,Iraq,49.3
+ISL,Iceland,0.0
+ITA,Italy,0.0
+JAM,Jamaica,0.9
+JPN,Japan,2.0
+KAZ,Kazakhstan,0.8
+KEN,Kenya,40.5
+KGZ,Kyrgyz Republic,2.4
+KHM,Cambodia,42.3
+KIR,Kiribati,5.9
+KOR,"Korea, Rep.",4.5
+KWT,Kuwait,0.0
+LAO,Lao PDR,54.8
+LBN,Lebanon,4.5
+LBR,Liberia,60.5
+LBY,Libya,16.6
+LCA,St. Lucia,0.4
+LKA,Sri Lanka,44.7
+LSO,Lesotho,25.6
+LTU,Lithuania,0.5
+LUX,Luxembourg,0.0
+LVA,Latvia,0.6
+MAR,Morocco,10.9
+MCO,Monaco,0.0
+MDG,Madagascar,65.7
+MDV,Maldives,34.8
+MEX,Mexico,17.6
+MHL,Marshall Islands,2.4
+MKD,North Macedonia,0.3
+MLI,Mali,92.5
+MLT,Malta,0.0
+MMR,Myanmar,58.3
+MNE,Montenegro,8.8
+MNG,Mongolia,17.9
+MNP,Northern Mariana Islands,0.2
+MOZ,Mozambique,55.0
+MRT,Mauritania,58.6
+MUS,Mauritius,48.7
+MWI,Malawi,38.0
+NAM,Namibia,41.4
+NCL,New Caledonia,0.2
+NER,Niger,70.4
+NGA,Nigeria,48.5
+NLD,Netherlands,0.0
+NOR,Norway,0.0
+NPL,Nepal,40.1
+NRU,Naoero,0.6
+NZL,New Zealand,0.0
+OMN,Oman,0.0
+PAK,Pakistan,56.0
+PAN,Panama,16.3
+PER,Peru,45.1
+PHL,Philippines,35.9
+PLW,Palau,0.6
+PNG,Papua New Guinea,22.3
+POL,Poland,4.2
+PRK,"Korea, Dem. People's Rep.",23.0
+PRT,Portugal,0.1
+PRY,Paraguay,15.1
+PYF,French Polynesia,1.5
+QAT,Qatar,0.0
+ROU,Romania,2.5
+RUS,Russian Federation,2.6
+RWA,Rwanda,38.3
+SAU,Saudi Arabia,0.6
+SDN,Sudan,73.7
+SEN,Senegal,46.4
+SGP,Singapore,0.0
+SLB,Solomon Islands,1.9
+SLE,Sierra Leone,49.3
+SLV,El Salvador,16.5
+SOM,"Somalia, Fed. Rep.",48.7
+SRB,Serbia,1.4
+SSD,South Sudan,94.2
+STP,São Tomé and Principe,82.4
+SUR,Suriname,15.8
+SVK,Slovak Republic,0.1
+SVN,Slovenia,0.5
+SWE,Sweden,0.3
+SWZ,Eswatini,17.0
+SXM,Sint Maarten (Dutch part),2.9
+SYC,Seychelles,48.7
+SYR,Syrian Arab Republic,41.1
+TCA,Turks and Caicos Islands,0.6
+TCD,Chad,82.0
+TGO,Togo,38.5
+TKM,Turkmenistan,8.4
+TLS,Timor-Leste,33.9
+TON,Tonga,0.3
+TTO,Trinidad and Tobago,8.6
+TUN,Tunisia,7.6
+TUR,Türkiye,14.1
+TUV,Tuvalu,50.9
+TZA,Tanzania,70.1
+UGA,Uganda,52.7
+URY,Uruguay,1.3
+USA,United States,0.1
+UZB,Uzbekistan,7.1
+VCT,St. Vincent and the Grenadines,2.8
+VEN,"Venezuela, RB",25.7
+VGB,British Virgin Islands,0.1
+VIR,Virgin Islands (US),1.1
+VNM,Viet Nam,32.5
+VUT,Vanuatu,3.1
+WSM,Samoa,34.6
+YEM,"Yemen, Rep.",44.2
+ZAF,South Africa,24.2
+ZMB,Zambia,48.3
+ZWE,Zimbabwe,54.9

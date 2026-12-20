@@ -1,0 +1,39 @@
+[
+  {
+    "code": "EN.ATM.PM25.MC.M3",
+    "file": "data/raw/EN.ATM.PM25.MC.M3.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/EN.ATM.PM25.MC.M3?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "6550b17c4072f42670405e85edb975f41eff19c91af55ff43c45b3e0785c48ae",
+    "licence": "CC BY 4.0",
+    "licence_note": "The World Bank lists this series as CC BY 4.0. Its source note says the original study files need a free account with the Institute for Health Metrics and Evaluation."
+  },
+  {
+    "code": "SP.URB.TOTL.IN.ZS",
+    "file": "data/raw/SP.URB.TOTL.IN.ZS.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/SP.URB.TOTL.IN.ZS?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "f60b4c0c315c639db2991661d03b28b1940ab3f512fdde59510d98194f1032ab",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "SP.POP.TOTL",
+    "file": "data/raw/SP.POP.TOTL.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "49c4d1d14aca1ec98f91ae420efcf8294f47455226e6cc0fb1d3fd58daba68bd",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "EN.POP.SLUM.UR.ZS",
+    "file": "data/raw/EN.POP.SLUM.UR.ZS.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/EN.POP.SLUM.UR.ZS?downloadformat=csv",
+    "world_bank_last_updated": "2026-11-11",
+    "retrieved": "2026-12-19",
+    "sha256": "a2c919aae28ae72035b78804fa839021d77f9d0ddd7fb4f6aa112f228f8e4ef2",
+    "licence": "CC BY 4.0"
+  }
+]

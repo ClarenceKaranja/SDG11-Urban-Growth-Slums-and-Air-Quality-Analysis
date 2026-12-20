@@ -1,0 +1,22 @@
+{
+  "first": 2000,
+  "year": 2023,
+  "last": 2025,
+  "places": 200,
+  "clean": 14,
+  "dirty": 34,
+  "clean_people": 7,
+  "fell": 164,
+  "africa_places": 48,
+  "africa_fell": 39,
+  "world": 32.9,
+  "times": 6.6,
+  "africa": 35.4,
+  "kenya": 20.3,
+  "kenya_then": 19.0,
+  "urban_then": 222,
+  "urban": 590,
+  "slum_year": 2022,
+  "slum_africa": 53.7,
+  "slum_kenya": 40.5
+}
